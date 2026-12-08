@@ -11,7 +11,7 @@ class CitySeeder extends Seeder
 {
     public function run(): void
     {
-        $province = Province::where('code', 'KALTARA')->firstOrFail();
+        $province = Province::where('code', '65')->firstOrFail();
 
         $cities = [
             ['code' => '65.01', 'name' => 'Kabupaten Bulungan'],
