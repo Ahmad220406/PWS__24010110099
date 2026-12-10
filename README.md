@@ -43,3 +43,6 @@ php artisan serve
 | DELETE | /districts/{district} | Hapus kecamatan (soft delete) | 204 |
 
 Aturan hapus: Province yang masih punya City dan City yang masih punya District ditolak dengan status 409.
+
+
+catatan : Di bagaian Tugas city saya commit langsung semua karena saya kira,commitnya bertahap seperti City di commit 1 kali dan District 1 kali
