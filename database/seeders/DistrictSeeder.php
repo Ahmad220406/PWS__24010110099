@@ -24,9 +24,9 @@ class DistrictSeeder extends Seeder
                 ['code' => '65.04.02', 'name' => 'Sesayap Hilir'],
             ],
             '65.71' => [
-                ['code' => '65.71.01', 'name' => 'Tarakan Timur'],
+                ['code' => '65.71.01', 'name' => 'Tarakan Barat'],
                 ['code' => '65.71.02', 'name' => 'Tarakan Tengah'],
-                ['code' => '65.71.03', 'name' => 'Tarakan Barat'],
+                ['code' => '65.71.03', 'name' => 'Tarakan Timur'],
                 ['code' => '65.71.04', 'name' => 'Tarakan Utara'],
             ],
         ];
